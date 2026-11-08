@@ -6,21 +6,21 @@ Jiri est une application web qui permet aux évaluateurs de mettre des notes aux
 
 Jiri permet notamment de :
 
-créer un jiri(= une épreuve) ;
+* créer un jiri(= une épreuve)
 
-définir sa date et ses horaires ;
+* définir sa date et ses horaires
 
-ajouter des évaluateurs ;
+* ajouter des évaluateurs
 
-ajouter des évalués ;
+* ajouter des évalués
 
-associer des projets aux évalués ;
+* associer des projets aux évalués
 
-permettre aux évaluateurs d’attribuer des notes et des commentaires ;
+* permettre aux évaluateurs d’attribuer des notes et des commentaires
 
-suivre l’avancement des évaluations ;
+* suivre l’avancement des évaluations
 
-consulter les résultats d’un étudiant.
+* consulter les résultats d’un étudiant
 
 ## Technologies utilisées
 
